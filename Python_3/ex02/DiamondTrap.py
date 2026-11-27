@@ -11,11 +11,11 @@ class King(Baratheon, Lannister):
     def set_eyes(self, color):
         '''Sets a King's eyes to color'''
         self.eyes = color
-    
+
     def set_hairs(self, color):
         '''Sets a King's hairs to color'''
         self.hairs = color
-    
+
     def get_eyes(self) -> str:
         '''Returns a King's eye color'''
         return self.eyes
@@ -23,3 +23,6 @@ class King(Baratheon, Lannister):
     def get_hairs(self) -> str:
         '''Returns a King's hair color'''
         return self.hairs
+
+    _eyes = property(get_eyes, set_eyes, doc="properties of eye color")
+    _hairs = property(get_hairs, set_hairs, doc="properties of hair color")
