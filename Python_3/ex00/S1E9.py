@@ -19,4 +19,5 @@ class Stark(Character):
     '''Stark, a Character subclass'''
 
     def __init__(self, first_name, is_alive=True):
+        '''A Stark is born'''
         super().__init__(first_name, is_alive)

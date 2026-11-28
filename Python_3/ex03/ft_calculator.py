@@ -1,4 +1,5 @@
 class calculator:
+    '''Calculator for a Vector and a scalar'''
 
     def __init__(self, vec):
         '''vector calculator constructor'''
